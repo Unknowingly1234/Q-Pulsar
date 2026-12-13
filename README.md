@@ -55,7 +55,7 @@ Q-Pulsar/
 ## Quick Start
 
 ```bash
-git clone https://github.com/<your-username>/Q-Pulsar.git
+git clone https://github.com/Unknowingly1234/Q-Pulsar.git
 cd Q-Pulsar
 pip install -r requirements.txt
 python qft_vs_fft.py
