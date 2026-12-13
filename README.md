@@ -77,6 +77,3 @@ Running `qft_vs_fft.py` prints the DM sweep and FFT vs. QFT metrics in the termi
 * **Interactive Club Tool:** Wrap the pipeline in a lightweight Streamlit web app so university astronomy clubs can upload `.fil` files and compare Classical FFT vs. QFT live.
 
 ---
-
-## License
-Released under the **MIT License**.
